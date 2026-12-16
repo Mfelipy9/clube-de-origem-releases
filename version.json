@@ -1,35 +1,25 @@
 {
-  "version": "0.10.2",
-  "versionCode": 22,
-  "summary": "Correções do teste no celular, substituição nova, cartas manuseáveis, pré-jogo visual, mercado com cards, 94 variações de som e aviso de atualização.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.2/clube-de-origem-v0.10.2.apk",
-  "size": 18727935,
-  "sha256": "c6a70ca8d3a63ca8b07c92091a94e54fb97afc3ce89bf6e97ca43c8f6def603c",
+  "version": "0.10.3.9",
+  "versionCode": 36,
+  "summary": "Modo Técnico em aba própria, como duelo de builds por turnos.",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.3.9/clube-de-origem-v0.10.3.9.apk",
+  "size": 35134200,
+  "sha256": "6ee837b05e243482d6d5ca2be7569209d493108d50d2dfa152909c7ecc3306dd",
   "changelog": {
     "fixed": [
-      "Amistoso: card do time/oponente não fica cortado/escuro; tocar no card central confirma; botão de confirmar sempre visível.",
-      "Sala de Troféus: borda inferior da vitrine aparece em paisagem.",
-      "Pausa/intervalo sem tempo de jogo, trilha ou velocidade (configuração de antes da partida).",
-      "Copa/Brasileirão não herdam o baralho da Carreira; comandar outro clube usa a build dele.",
-      "Contratação: contratar não some mais da tela sem retorno; erros claros de saldo/já contratado/elenco cheio."
+      "Técnico fora dos modos do jogador; save do técnico migrado sem perder progresso.",
+      "Home e menus sem entradas repetidas, sobreposição ou corte."
     ],
     "added": [
-      "Minha build / Coleção de cartas fora de campo, com baralho persistente para Amistoso/Copa/Brasileirão.",
-      "Substituição nova com campo, banco, prévia, confirmar/cancelar e desfazer seleção.",
-      "Tela Jogar com cards premium dos modos e status real.",
-      "Aviso de nova versão pelo canal público, com changelog antes de baixar.",
-      "Tela de Novidades com histórico de versões.",
-      "Pré-jogo visual de transmissão: estádio do mandante em cena grande, horário, clima/vento/temperatura, confronto e formações verticais lado a lado.",
-      "Banco de 94 variações de som da partida, sem repetir em sequência e sincronizado ao lance real.",
-      "Estádios dos 16 clubes diferentes no pré-jogo e na partida; clima evolui durante o jogo com aviso.",
-      "Mercado com cards premium de jogador e contrato com confirmação e sucesso animado."
+      "Aba especial Modo Técnico: carreira, builds, prancheta e partidas próprias.",
+      "Turno parado para montar o combo em leque; lançou, os pontinhos jogam e o técnico adversário responde com a build dele.",
+      "Counter no lance, domínio/multiplicador, carta da virada, draft 1 de 3 e relatório do turno.",
+      "Toque em Craque na tela inicial para colocar seu nick ou nome em um campo só."
     ],
     "improved": [
-      "Menus mais limpos com detalhes expansíveis.",
-      "Troféus desbloqueados animados.",
-      "Volume padrão da música em 20%.",
-      "Ambientação e bola com 94 variações, sem repetição em sequência e sincronizadas ao lance.",
-      "Card da tela Jogar é só Carreira; NG+ só aparece ao terminar a Carreira."
+      "Cartas com arte própria por família, moldura, raridade e sons de combo.",
+      "Sala de Troféus viva, cada troféu em pixel art próprio conforme a conquista.",
+      "Telas de informação com resumo primeiro; câmera só longe e HUD do jogador fora do campo."
     ]
   }
 }
