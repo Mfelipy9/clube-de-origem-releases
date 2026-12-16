@@ -1,0 +1,35 @@
+{
+  "version": "0.10.2",
+  "versionCode": 22,
+  "summary": "Correções do teste no celular, substituição nova, cartas manuseáveis, pré-jogo visual, mercado com cards, 94 variações de som e aviso de atualização.",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.2/clube-de-origem-v0.10.2.apk",
+  "size": 18727935,
+  "sha256": "c6a70ca8d3a63ca8b07c92091a94e54fb97afc3ce89bf6e97ca43c8f6def603c",
+  "changelog": {
+    "fixed": [
+      "Amistoso: card do time/oponente não fica cortado/escuro; tocar no card central confirma; botão de confirmar sempre visível.",
+      "Sala de Troféus: borda inferior da vitrine aparece em paisagem.",
+      "Pausa/intervalo sem tempo de jogo, trilha ou velocidade (configuração de antes da partida).",
+      "Copa/Brasileirão não herdam o baralho da Carreira; comandar outro clube usa a build dele.",
+      "Contratação: contratar não some mais da tela sem retorno; erros claros de saldo/já contratado/elenco cheio."
+    ],
+    "added": [
+      "Minha build / Coleção de cartas fora de campo, com baralho persistente para Amistoso/Copa/Brasileirão.",
+      "Substituição nova com campo, banco, prévia, confirmar/cancelar e desfazer seleção.",
+      "Tela Jogar com cards premium dos modos e status real.",
+      "Aviso de nova versão pelo canal público, com changelog antes de baixar.",
+      "Tela de Novidades com histórico de versões.",
+      "Pré-jogo visual de transmissão: estádio do mandante em cena grande, horário, clima/vento/temperatura, confronto e formações verticais lado a lado.",
+      "Banco de 94 variações de som da partida, sem repetir em sequência e sincronizado ao lance real.",
+      "Estádios dos 16 clubes diferentes no pré-jogo e na partida; clima evolui durante o jogo com aviso.",
+      "Mercado com cards premium de jogador e contrato com confirmação e sucesso animado."
+    ],
+    "improved": [
+      "Menus mais limpos com detalhes expansíveis.",
+      "Troféus desbloqueados animados.",
+      "Volume padrão da música em 20%.",
+      "Ambientação e bola com 94 variações, sem repetição em sequência e sincronizadas ao lance.",
+      "Card da tela Jogar é só Carreira; NG+ só aparece ao terminar a Carreira."
+    ]
+  }
+}
