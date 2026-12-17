@@ -1,15 +1,15 @@
 {
-  "version": "0.10.4.17",
-  "versionCode": 54,
-  "summary": "Balanceamento e save.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.17/clube-de-origem-v0.10.4.17.apk",
-  "size": 35183415,
-  "sha256": "f84014110e6f2ee705aa8ac31463af281988c7ffcd91c6ec3fa6e47096030c48",
+  "version": "0.10.4.18",
+  "versionCode": 55,
+  "summary": "Atualização oficial do Clube de Origem.",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.18/clube-de-origem-v0.10.4.18.apk",
+  "size": 35187511,
+  "sha256": "24f0f4975fa5fb28668b14dfd5a62dda62f37c04504396b01050bb287d0210f4",
   "changelog": {
     "fixed": [],
     "added": [],
     "improved": [
-      "Balanceamento e save."
+      "Atualização oficial do Clube de Origem."
     ]
   }
 }
