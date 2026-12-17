@@ -14,6 +14,8 @@ Desenvolvido com Viet - Felipy, programação, sistemas de build/cartas, arte em
 
 ![Tela inicial](imagens/home.png)
 
+![Tour em três colunas do Clube de Origem](imagens/tour.png)
+
 ## O que é o jogo
 
 Não ganha quem tem o dedo mais rápido: ganha quem **montou a build certa**.
