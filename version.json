@@ -1,10 +1,10 @@
 {
-  "version": "0.10.4.19",
-  "versionCode": 56,
+  "version": "0.10.4.20",
+  "versionCode": 57,
   "summary": "Atualização oficial do Clube de Origem.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.19/clube-de-origem-v0.10.4.19.apk",
-  "size": 35187511,
-  "sha256": "194edc064c56047ed76340cdfcf856b684271a8701e5430972aadb67fc89c0ad",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.20/clube-de-origem-v0.10.4.20.apk",
+  "size": 36013309,
+  "sha256": "49bfcdf71c7a79b6057ec96eb5f6dde0c3c6e0d41a4338c0b7357fd5f2a901a2",
   "changelog": {
     "fixed": [],
     "added": [],
