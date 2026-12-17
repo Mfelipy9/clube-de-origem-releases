@@ -1,17 +1,15 @@
 {
-  "version": "0.10.4.10",
-  "versionCode": 47,
-  "summary": "Save separado, Expedição 0/48 e trava anti-modificação.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.10/clube-de-origem-v0.10.4.10.apk",
+  "version": "0.10.4.11",
+  "versionCode": 48,
+  "summary": "Correção do falso positivo da trava anti-modificação.",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.11/clube-de-origem-v0.10.4.11.apk",
   "size": 35162935,
-  "sha256": "9136a77fd4d02fcf1bbf96c92a3f1c38454f13fde4f8427720d507966c86d761",
+  "sha256": "a112e1ff1488eed77f613b64bca6b2f83ea7e07d024bb23ca17b7ee3625e8e0f",
   "changelog": {
-    "fixed": [],
-    "added": [
-      "Save separado.",
-      "Expedição 0/48.",
-      "Trava anti-modificação."
+    "fixed": [
+      "Falso positivo da trava anti-modificação."
     ],
+    "added": [],
     "improved": []
   }
 }
