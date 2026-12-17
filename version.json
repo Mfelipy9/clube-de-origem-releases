@@ -1,25 +1,22 @@
 {
-  "version": "0.10.3.9",
-  "versionCode": 36,
-  "summary": "Modo Técnico em aba própria, como duelo de builds por turnos.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.3.9/clube-de-origem-v0.10.3.9.apk",
-  "size": 35134200,
-  "sha256": "6ee837b05e243482d6d5ca2be7569209d493108d50d2dfa152909c7ecc3306dd",
+  "version": "0.10.4.9",
+  "versionCode": 46,
+  "summary": "Modo Expedição com 5 lendas e builds mandando de verdade.",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.9/clube-de-origem-v0.10.4.9.apk",
+  "size": 35154680,
+  "sha256": "cc14d0c57c573f0894ed43d011483f2426b014028f2b9907c1f10ae7ebee03be",
   "changelog": {
     "fixed": [
-      "Técnico fora dos modos do jogador; save do técnico migrado sem perder progresso.",
-      "Home e menus sem entradas repetidas, sobreposição ou corte."
+      "Bola parada, cruzamento, linha e forecast corrigidos."
     ],
     "added": [
-      "Aba especial Modo Técnico: carreira, builds, prancheta e partidas próprias.",
-      "Turno parado para montar o combo em leque; lançou, os pontinhos jogam e o técnico adversário responde com a build dele.",
-      "Counter no lance, domínio/multiplicador, carta da virada, draft 1 de 3 e relatório do turno.",
-      "Toque em Craque na tela inicial para colocar seu nick ou nome em um campo só."
+      "Modo Expedição: seed copiável, mapa ramificado, 3 corações e 1 de 3 pranchetas por run.",
+      "5 lendas: Rei, Pibe, Arquiteto, Kaiser e Pulga.",
+      "Tutorial da Expedição.",
+      "Troféus Cinco Lendas (x/5) e 300 Seeds (x/300)."
     ],
     "improved": [
-      "Cartas com arte própria por família, moldura, raridade e sons de combo.",
-      "Sala de Troféus viva, cada troféu em pixel art próprio conforme a conquista.",
-      "Telas de informação com resumo primeiro; câmera só longe e HUD do jogador fora do campo."
+      "14+30 builds rebalanceadas: build boa voa, bagunçada sofre, absurda quebra — sem receita pronta."
     ]
   }
 }
