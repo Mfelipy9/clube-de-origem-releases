@@ -1,13 +1,13 @@
 {
-  "version": "0.10.4.14",
-  "versionCode": 51,
-  "summary": "Teste 20h NG10.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.14/clube-de-origem-v0.10.4.14.apk",
-  "size": 35171127,
-  "sha256": "19165e1a54cfc499fe98be66f463b67d9c787e1b730640df38b50080603c020f",
+  "version": "0.10.4.15",
+  "versionCode": 52,
+  "summary": "Teste 100h.",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.15/clube-de-origem-v0.10.4.15.apk",
+  "size": 35175223,
+  "sha256": "d4487ecdd5502d14410f46462f56a4d98d860fe586f0202e3a0cbd34aeece385",
   "changelog": {
     "fixed": [
-      "Teste 20h NG10."
+      "Teste 100h."
     ],
     "added": [],
     "improved": []
