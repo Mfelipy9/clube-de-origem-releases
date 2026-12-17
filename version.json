@@ -1,13 +1,13 @@
 {
-  "version": "0.10.4.11",
-  "versionCode": 48,
-  "summary": "Correção do falso positivo da trava anti-modificação.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.11/clube-de-origem-v0.10.4.11.apk",
-  "size": 35162935,
-  "sha256": "a112e1ff1488eed77f613b64bca6b2f83ea7e07d024bb23ca17b7ee3625e8e0f",
+  "version": "0.10.4.12",
+  "versionCode": 49,
+  "summary": "Correções a partir do teste de 3h.",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.12/clube-de-origem-v0.10.4.12.apk",
+  "size": 35167031,
+  "sha256": "519a16a5251bc7d4e4d5062382928e76ebae8fcb697cce5c2a74f4cec26515bc",
   "changelog": {
     "fixed": [
-      "Falso positivo da trava anti-modificação."
+      "Correções a partir do teste de 3h."
     ],
     "added": [],
     "improved": []
