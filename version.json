@@ -1,15 +1,1 @@
-{
-  "version": "0.10.4.20",
-  "versionCode": 57,
-  "summary": "Atualização oficial do Clube de Origem.",
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.20/clube-de-origem-v0.10.4.20.apk",
-  "size": 36013309,
-  "sha256": "49bfcdf71c7a79b6057ec96eb5f6dde0c3c6e0d41a4338c0b7357fd5f2a901a2",
-  "changelog": {
-    "fixed": [],
-    "added": [],
-    "improved": [
-      "Atualização oficial do Clube de Origem."
-    ]
-  }
-}
+{"apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.21/clube-de-origem-v0.10.4.21.apk", "changelog": {"added": ["19 artes novas das cartas do técnico e 109 das cartas do jogador, sem corte.", "Abertura nova com placa LED, home com fundo por horário e troféus transitando.", "Meu Estádio premium, 16 estádios adversários para visualizar e pré-jogo casa/fora."], "fixed": ["Arquibancada adversária, Sala de Troféus e chips do pré-jogo corrigidos."], "improved": ["Requisitos dos troféus mais difíceis, com progresso visível."]}, "sha256": "5edb82c211ad8aedf02ccd38105903d050b5ab20abd46549f9736f20dc336c12", "size": 48480025, "summary": "Artes novas das cartas, abertura e home renovadas, Meu Estádio premium e 16 estádios adversários.", "version": "0.10.4.21", "versionCode": 58}
