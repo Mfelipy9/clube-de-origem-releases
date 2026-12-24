@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.47**
+**Versão atual: v0.10.4.48**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
