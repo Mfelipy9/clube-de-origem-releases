@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.45**
+**Versão atual: v0.10.4.46**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
@@ -50,7 +50,7 @@ entre partidas. São **30 builds de técnico** para desbloquear e dominar.
 
 - **Amistoso** — partida rápida contra qualquer clube, casa ou fora, com
   dificuldade e critério de empate configuráveis.
-- **Carreira** — liga com **17 clubes fictícios** e 16 rodadas, mercado,
+- **Carreira** — liga com **17 clubes fictícios** e 17 rodadas (uma folga para cada clube), mercado,
   contratos, patrocínios e eventos. Terminou? A temporada recomeça mais
   difícil, até +10.
 - **Copa** — mata-mata com chaveamento visual; empate se resolve na
