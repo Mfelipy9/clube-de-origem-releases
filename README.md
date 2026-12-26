@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.48**
+**Versão atual: v0.10.4.54**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
@@ -12,6 +12,27 @@ partida** — internet só para verificar e baixar atualização, se você quise
 builds, cartas, clubes e troféus explicados.
 
 ![Tela de abertura do Clube de Origem](imagens/abertura.png)
+
+## Novidades da v0.10.4.54
+
+A maior expansão de cartas até aqui: **58 cartas novas (128 → 186)**,
+**18 relíquias** da temporada e **27 cartas de comando** do técnico.
+
+- Famílias de cartas completas (todas com 6) e as assinaturas
+  **Noite de final** (Campeão) e **Não cai nunca** (Invicto).
+- **Elementos sem fraqueza entre si:** repetir o elemento dá Ressonância
+  (+5% com 2 cartas, +8% com 3 ou mais, com teto); misturar dá Harmonia
+  (+6 de confiança, 1x por tempo).
+- **Evento ATIVA/BASE:** com a condição do jogo valendo, efeito cheio;
+  sem ela, metade do valor — nunca carta morta, com selo verde/amarelo.
+- **8 comandos novos do técnico**, um para cada build extra, e
+  **9 relíquias novas de tema**, com chance maior quando combinam com a build.
+- Relíquia agora só age dentro da Carreira do mesmo papel — não vaza para
+  Amistoso, Copa, Brasileirão nem Expedição.
+
+![Cartas de elemento e de evento na mão](imagens/cartas-novas.png)
+
+![Escolha de relíquia da temporada](imagens/reliquias.png)
 
 ## O que é o jogo
 
@@ -69,7 +90,11 @@ nada vaza de um para o outro.
   rostos em pixel art** entre elenco, mercado, atletas e técnicos/técnicas.
 - **Mercado** com 72 jogadores fictícios para contratar, vender e montar o
   elenco que combina com a sua build.
-- **14 builds de jogador** e **128 cartas**, todas com arte própria.
+- **14 builds de jogador** e **186 cartas**, todas com arte própria — incluindo
+  cartas de elemento (Fogo, Gelo, Raio e Vento, sem fraqueza entre eles),
+  cartas de evento com regra ATIVA/BASE e **27 cartas de comando** do técnico.
+- **18 relíquias da temporada** para escolher 1 de 3 nas rodadas 5, 10 e 15
+  da Carreira (máximo de 3), valendo só dentro da temporada.
 - **Meu Estádio** para melhorar por fases, escudos para colecionar e um
   editor para desenhar o seu.
 - **Sala de Troféus** com vitrine em deslize infinito: troféu bloqueado fica
