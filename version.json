@@ -1,20 +1,20 @@
 {
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.57/clube-de-origem-v0.10.4.57.apk",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.58/clube-de-origem-v0.10.4.58.apk",
   "changelog": {
-    "added": [
-      "3 builds de fantasia do jogador: Mago do Meio-Campo, Paladino da Defesa e Bárbaro da Área (14 → 17 estilos).",
-      "3 assinaturas novas (186 → 189 cartas): Grimório aberto, Juramento da muralha e Bomba de longe.",
-      "Bárbaro: no contra-ataque, carta de transição dispara chute de longe na hora no gol, 1x por tempo, sem gol garantido.",
-      "Desbloqueio das 3 por feito temático ou 1.400 moedas."
+    "added": [],
+    "fixed": [
+      "Aviso “FPS caiu para X” aparecendo no meio da partida, em todos os modos."
     ],
-    "fixed": [],
-    "improved": []
+    "improved": [
+      "Qualidade Recomendada baixa sozinha em silêncio quando o FPS cai, sem banner interrompendo o lance.",
+      "Contador de FPS continua opcional em Configurações; aviso de bateria baixa mantido."
+    ]
   },
   "mandatory": false,
-  "sha256": "3c0b3c6bae1254524546f1f1acb719a76b3134a6cf4ef282dbe32ae053c450d3",
-  "size": 72809178,
-  "sizeBytes": 72809178,
-  "summary": "3 builds de fantasia do jogador: Mago, Paladino e Bárbaro — 17 estilos e 189 cartas.",
-  "version": "0.10.4.57",
-  "versionCode": 99
+  "sha256": "272b706fcc0799d816aaa6a7b23745150496cc5d6c786fa8c3d630d0a37f5815",
+  "size": 72813274,
+  "sizeBytes": 72813274,
+  "summary": "Sem aviso de FPS na partida: a qualidade Recomendada ajusta em silêncio.",
+  "version": "0.10.4.58",
+  "versionCode": 100
 }
