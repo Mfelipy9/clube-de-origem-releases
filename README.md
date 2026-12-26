@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.55**
+**Versão atual: v0.10.4.57**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
@@ -13,27 +13,19 @@ builds, cartas, clubes e troféus explicados.
 
 ![Tela de abertura do Clube de Origem](imagens/abertura.png)
 
-## Novidades da v0.10.4.55
+## Novidades da v0.10.4.57
 
-**Modo Técnico sem escolha de dificuldade — agora ela é crescente.**
-Em Carreira, Copa, Brasileirão, Amistoso e Expedição, no 5×5 e no 11×11,
-acabou o seletor Fácil/Normal/Elite do técnico: começa leve e o técnico
-adversário monta cada vez melhor a build dele conforme você avança
-(rodada, fase, parada da Expedição ou progresso da conta e sequência de
-vitórias no amistoso), com a recompensa subindo de ×0,85 para ×1,30.
-O modo jogador mantém Fácil/Normal/Elite.
+**3 builds de fantasia do jogador** — um degrau acima das atuais:
 
-Correções de tela:
+- 🔮 **Mago do Meio-Campo** (passe 97) com **Grimório aberto**
+- 🛡️ **Paladino da Defesa** (marcação 97) com **Juramento da muralha**
+- 🪓 **Bárbaro da Área** (finalização 97) com **Bomba de longe** — no
+  contra-ataque, o chute de longe sai na hora no gol, sem gol garantido
 
-- Faixa de elemento (▲ FOGO, ❄ GELO, ⚡ RAIO, 🌬 VENTO) e faixa EVENTO
-  inteiras na carta grande do draft e na coleção, sem o custo por cima.
-- Coleção fora de partida acesa e legível — cinza é só carta bloqueada —
-  e tocar numa carta abre o detalhe dela.
-- Escolha de relíquia com as 3 opções lado a lado, sem rolar a tela.
+Desbloqueio por feito temático ou 1.400 moedas. Agora são **17 estilos**
+de jogador e **189 cartas**.
 
-![Amistoso do técnico: dificuldade crescente, sem seletor](imagens/tecnico-progressivo.png)
-
-![Escolha de relíquia com as 3 opções](imagens/reliquias.png)
+![As 3 builds de fantasia](imagens/builds-fantasia.png)
 
 ## O que é o jogo
 
@@ -92,7 +84,7 @@ nada vaza de um para o outro.
   rostos em pixel art** entre elenco, mercado, atletas e técnicos/técnicas.
 - **Mercado** com 72 jogadores fictícios para contratar, vender e montar o
   elenco que combina com a sua build.
-- **14 builds de jogador** e **186 cartas**, todas com arte própria — incluindo
+- **17 builds de jogador** e **189 cartas**, todas com arte própria — incluindo
   cartas de elemento (Fogo, Gelo, Raio e Vento, sem fraqueza entre eles),
   cartas de evento com regra ATIVA/BASE e **27 cartas de comando** do técnico.
 - **18 relíquias da temporada** para escolher 1 de 3 nas rodadas 5, 10 e 15
