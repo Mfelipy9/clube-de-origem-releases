@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.54**
+**Versão atual: v0.10.4.55**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
@@ -13,26 +13,27 @@ builds, cartas, clubes e troféus explicados.
 
 ![Tela de abertura do Clube de Origem](imagens/abertura.png)
 
-## Novidades da v0.10.4.54
+## Novidades da v0.10.4.55
 
-A maior expansão de cartas até aqui: **58 cartas novas (128 → 186)**,
-**18 relíquias** da temporada e **27 cartas de comando** do técnico.
+**Modo Técnico sem escolha de dificuldade — agora ela é crescente.**
+Em Carreira, Copa, Brasileirão, Amistoso e Expedição, no 5×5 e no 11×11,
+acabou o seletor Fácil/Normal/Elite do técnico: começa leve e o técnico
+adversário monta cada vez melhor a build dele conforme você avança
+(rodada, fase, parada da Expedição ou progresso da conta e sequência de
+vitórias no amistoso), com a recompensa subindo de ×0,85 para ×1,30.
+O modo jogador mantém Fácil/Normal/Elite.
 
-- Famílias de cartas completas (todas com 6) e as assinaturas
-  **Noite de final** (Campeão) e **Não cai nunca** (Invicto).
-- **Elementos sem fraqueza entre si:** repetir o elemento dá Ressonância
-  (+5% com 2 cartas, +8% com 3 ou mais, com teto); misturar dá Harmonia
-  (+6 de confiança, 1x por tempo).
-- **Evento ATIVA/BASE:** com a condição do jogo valendo, efeito cheio;
-  sem ela, metade do valor — nunca carta morta, com selo verde/amarelo.
-- **8 comandos novos do técnico**, um para cada build extra, e
-  **9 relíquias novas de tema**, com chance maior quando combinam com a build.
-- Relíquia agora só age dentro da Carreira do mesmo papel — não vaza para
-  Amistoso, Copa, Brasileirão nem Expedição.
+Correções de tela:
 
-![Cartas de elemento e de evento na mão](imagens/cartas-novas.png)
+- Faixa de elemento (▲ FOGO, ❄ GELO, ⚡ RAIO, 🌬 VENTO) e faixa EVENTO
+  inteiras na carta grande do draft e na coleção, sem o custo por cima.
+- Coleção fora de partida acesa e legível — cinza é só carta bloqueada —
+  e tocar numa carta abre o detalhe dela.
+- Escolha de relíquia com as 3 opções lado a lado, sem rolar a tela.
 
-![Escolha de relíquia da temporada](imagens/reliquias.png)
+![Amistoso do técnico: dificuldade crescente, sem seletor](imagens/tecnico-progressivo.png)
+
+![Escolha de relíquia com as 3 opções](imagens/reliquias.png)
 
 ## O que é o jogo
 
@@ -69,8 +70,9 @@ entre partidas. São **30 builds de técnico** para desbloquear e dominar.
 
 ## Modos
 
-- **Amistoso** — partida rápida contra qualquer clube, casa ou fora, com
-  dificuldade e critério de empate configuráveis.
+- **Amistoso** — partida rápida contra qualquer clube, casa ou fora. No
+  jogador, dificuldade Fácil/Normal/Elite; no técnico, dificuldade
+  crescente pelo progresso da conta. Critério de empate configurável.
 - **Carreira** — liga com **17 clubes fictícios** e 17 rodadas (uma folga para cada clube), mercado,
   contratos, patrocínios e eventos. Terminou? A temporada recomeça mais
   difícil, até +10.
