@@ -1,21 +1,20 @@
 {
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.55/clube-de-origem-v0.10.4.55.apk",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.57/clube-de-origem-v0.10.4.57.apk",
   "changelog": {
     "added": [
-      "Modo Técnico sem escolha de dificuldade: em Carreira, Copa, Brasileirão, Amistoso e Expedição (5×5 e 11×11) a dificuldade é crescente — começa leve e o técnico adversário monta cada vez melhor a build dele conforme você avança (rodada, fase, parada da Expedição ou progresso da conta e sequência de vitórias no amistoso), com a recompensa subindo de ×0,85 para ×1,30. O modo jogador mantém Fácil/Normal/Elite."
+      "3 builds de fantasia do jogador: Mago do Meio-Campo, Paladino da Defesa e Bárbaro da Área (14 → 17 estilos).",
+      "3 assinaturas novas (186 → 189 cartas): Grimório aberto, Juramento da muralha e Bomba de longe.",
+      "Bárbaro: no contra-ataque, carta de transição dispara chute de longe na hora no gol, 1x por tempo, sem gol garantido.",
+      "Desbloqueio das 3 por feito temático ou 1.400 moedas."
     ],
-    "fixed": [
-      "Faixa de elemento (▲ FOGO, ❄ GELO, ⚡ RAIO, 🌬 VENTO) e faixa EVENTO atrás do custo na carta grande do draft e na coleção.",
-      "Coleção de cartas apagada com \"esperando o apito\" fora de partida — agora acesa, com contexto de uso e toque abrindo o detalhe.",
-      "Terceira relíquia abaixo da dobra na escolha da temporada — as 3 opções cabem lado a lado, sem rolar."
-    ],
+    "fixed": [],
     "improved": []
   },
   "mandatory": false,
-  "sha256": "2a3a194546956cf76076f7bc6c398008abb187ffd4bc89b22f2961f8f5320a01",
-  "size": 72485338,
-  "sizeBytes": 72485338,
-  "summary": "Técnico sem escolha de dificuldade (crescente em todos os modos) + correções de tela: faixa da carta, coleção acesa e relíquias lado a lado.",
-  "version": "0.10.4.55",
-  "versionCode": 97
+  "sha256": "3c0b3c6bae1254524546f1f1acb719a76b3134a6cf4ef282dbe32ae053c450d3",
+  "size": 72809178,
+  "sizeBytes": 72809178,
+  "summary": "3 builds de fantasia do jogador: Mago, Paladino e Bárbaro — 17 estilos e 189 cartas.",
+  "version": "0.10.4.57",
+  "versionCode": 99
 }
