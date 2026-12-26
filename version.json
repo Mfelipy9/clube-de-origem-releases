@@ -1,1 +1,21 @@
-{"apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.54/clube-de-origem-v0.10.4.54.apk", "changelog": {"added": ["58 cartas novas (128 → 186): famílias completas com 6 cartas e as assinaturas Noite de final (Campeão) e Não cai nunca (Invicto).", "20 cartas de elemento (Fogo, Gelo, Raio e Vento) sem fraqueza entre elementos: Ressonância +5% com 2 cartas do mesmo elemento e +8% com 3 ou mais (teto); Harmonia +6 de confiança ao misturar elementos, 1x por tempo. Assinaturas de elemento só depois da 1ª temporada ou no NG+.", "12 cartas de evento (clima, estádio/torcida e momento) com regra ATIVA/BASE e selo verde/amarelo na mão e no draft.", "8 cartas de comando novas do técnico (19 → 27), uma para cada build extra.", "9 relíquias novas de tema (9 → 18) nas escolhas das rodadas 5/10/15 da Carreira, com peso maior quando o tema combina com a build."], "fixed": ["Relíquia da temporada agindo fora da Carreira: o efeito fica preso à temporada do mesmo papel, sem vazar para Amistoso, Copa, Brasileirão nem Expedição."], "improved": []}, "mandatory": false, "sha256": "ddc0dbab707f6be6a485f49496592e434edde17c7c67c07d52c74c5f595021d4", "size": 72485338, "sizeBytes": 72485338, "summary": "186 cartas: famílias completas, elementos sem fraqueza, evento ATIVA/BASE, comando do técnico 27 e 18 relíquias da temporada.", "version": "0.10.4.54", "versionCode": 96}
+{
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.55/clube-de-origem-v0.10.4.55.apk",
+  "changelog": {
+    "added": [
+      "Modo Técnico sem escolha de dificuldade: em Carreira, Copa, Brasileirão, Amistoso e Expedição (5×5 e 11×11) a dificuldade é crescente — começa leve e o técnico adversário monta cada vez melhor a build dele conforme você avança (rodada, fase, parada da Expedição ou progresso da conta e sequência de vitórias no amistoso), com a recompensa subindo de ×0,85 para ×1,30. O modo jogador mantém Fácil/Normal/Elite."
+    ],
+    "fixed": [
+      "Faixa de elemento (▲ FOGO, ❄ GELO, ⚡ RAIO, 🌬 VENTO) e faixa EVENTO atrás do custo na carta grande do draft e na coleção.",
+      "Coleção de cartas apagada com \"esperando o apito\" fora de partida — agora acesa, com contexto de uso e toque abrindo o detalhe.",
+      "Terceira relíquia abaixo da dobra na escolha da temporada — as 3 opções cabem lado a lado, sem rolar."
+    ],
+    "improved": []
+  },
+  "mandatory": false,
+  "sha256": "2a3a194546956cf76076f7bc6c398008abb187ffd4bc89b22f2961f8f5320a01",
+  "size": 72485338,
+  "sizeBytes": 72485338,
+  "summary": "Técnico sem escolha de dificuldade (crescente em todos os modos) + correções de tela: faixa da carta, coleção acesa e relíquias lado a lado.",
+  "version": "0.10.4.55",
+  "versionCode": 97
+}
