@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.57**
+**Versão atual: v0.10.4.58**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
@@ -13,19 +13,16 @@ builds, cartas, clubes e troféus explicados.
 
 ![Tela de abertura do Clube de Origem](imagens/abertura.png)
 
-## Novidades da v0.10.4.57
+## Novidades da v0.10.4.58
 
-**3 builds de fantasia do jogador** — um degrau acima das atuais:
+**Sem aviso de FPS na partida** — acabou o aviso “FPS caiu para X” em
+todos os modos (jogador e técnico, 5×5 e 11×11, Amistoso, Carreira,
+Copa, Brasileirão e Expedição). A qualidade **Recomendada** continua
+baixando sozinha quando o FPS cai, agora **em silêncio**, sem banner
+interrompendo o lance. O **contador de FPS** continua opcional em
+Configurações e o aviso de **bateria baixa** continua como estava.
 
-- 🔮 **Mago do Meio-Campo** (passe 97) com **Grimório aberto**
-- 🛡️ **Paladino da Defesa** (marcação 97) com **Juramento da muralha**
-- 🪓 **Bárbaro da Área** (finalização 97) com **Bomba de longe** — no
-  contra-ataque, o chute de longe sai na hora no gol, sem gol garantido
-
-Desbloqueio por feito temático ou 1.400 moedas. Agora são **17 estilos**
-de jogador e **189 cartas**.
-
-![As 3 builds de fantasia](imagens/builds-fantasia.png)
+![Partida sem banner de FPS](imagens/partida-sem-banner-fps.png)
 
 ## O que é o jogo
 
