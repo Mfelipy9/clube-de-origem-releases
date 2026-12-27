@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.58**
+**Versão atual: v0.10.4.59**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
@@ -13,16 +13,17 @@ builds, cartas, clubes e troféus explicados.
 
 ![Tela de abertura do Clube de Origem](imagens/abertura.png)
 
-## Novidades da v0.10.4.58
+## Novidades da v0.10.4.59
 
-**Sem aviso de FPS na partida** — acabou o aviso “FPS caiu para X” em
-todos os modos (jogador e técnico, 5×5 e 11×11, Amistoso, Carreira,
-Copa, Brasileirão e Expedição). A qualidade **Recomendada** continua
-baixando sozinha quando o FPS cai, agora **em silêncio**, sem banner
-interrompendo o lance. O **contador de FPS** continua opcional em
-Configurações e o aviso de **bateria baixa** continua como estava.
+- 🪓 Bárbaro da Área: desbloqueio por compra **1.400 → 2.800 moedas** (feito temático continua; força e bônus sem mudança).
 
-![Partida sem banner de FPS](imagens/partida-sem-banner-fps.png)
+**Modo Jogador sem escolha de dificuldade — agora ela é crescente**, igual ao técnico.
+
+- ⭐ Carreira, Copa, Brasileirão e Amistoso 5×5 sem Fácil/Normal/Elite: começa leve e aperta rodada a rodada, fase a fase ou pelo progresso da conta + sequência de vitórias no Amistoso.
+- 📈 O adversário monta cada vez melhor o plano dele, erra menos e pressiona mais na reta final; a recompensa sobe de ×0,85 para ×1,30.
+- 🧠 Técnico continua igual, incluindo Expedição. Save antigo abre normalmente; a escolha antiga é ignorada.
+
+![Amistoso do jogador sem seletor de dificuldade](imagens/jogador-progressivo.png)
 
 ## O que é o jogo
 
@@ -59,9 +60,9 @@ entre partidas. São **30 builds de técnico** para desbloquear e dominar.
 
 ## Modos
 
-- **Amistoso** — partida rápida contra qualquer clube, casa ou fora. No
-  jogador, dificuldade Fácil/Normal/Elite; no técnico, dificuldade
-  crescente pelo progresso da conta. Critério de empate configurável.
+- **Amistoso** — partida rápida contra qualquer clube, casa ou fora.
+  Dificuldade crescente sem escolha nos dois papéis, pelo progresso da
+  conta e sequência de vitórias. Critério de empate configurável.
 - **Carreira** — liga com **17 clubes fictícios** e 17 rodadas (uma folga para cada clube), mercado,
   contratos, patrocínios e eventos. Terminou? A temporada recomeça mais
   difícil, até +10.
