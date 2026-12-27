@@ -1,20 +1,18 @@
 {
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.58/clube-de-origem-v0.10.4.58.apk",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.59/clube-de-origem-v0.10.4.59.apk",
   "changelog": {
-    "added": [],
-    "fixed": [
-      "Aviso “FPS caiu para X” aparecendo no meio da partida, em todos os modos."
+    "added": [
+      "Modo Jogador sem escolha de dificuldade: Carreira, Copa, Brasileirão e Amistoso 5×5 com dificuldade crescente (rodada, fase ou progresso da conta + sequência de vitórias), recompensa ×0,85→×1,30. Técnico continua igual.",
+      "Bárbaro da Área mais caro: desbloqueio por compra 1.400 → 2.800 moedas (feito temático continua; força e bônus sem mudança)."
     ],
-    "improved": [
-      "Qualidade Recomendada baixa sozinha em silêncio quando o FPS cai, sem banner interrompendo o lance.",
-      "Contador de FPS continua opcional em Configurações; aviso de bateria baixa mantido."
-    ]
+    "fixed": [],
+    "improved": []
   },
   "mandatory": false,
-  "sha256": "272b706fcc0799d816aaa6a7b23745150496cc5d6c786fa8c3d630d0a37f5815",
-  "size": 72813274,
-  "sizeBytes": 72813274,
-  "summary": "Sem aviso de FPS na partida: a qualidade Recomendada ajusta em silêncio.",
-  "version": "0.10.4.58",
-  "versionCode": 100
+  "sha256": "a15d69bf09824ae58f2aa188397c836c9e9f668f44b4ff007ad5a204357137ab",
+  "size": 72809178,
+  "sizeBytes": 72809178,
+  "summary": "Jogador sem Fácil/Normal/Elite: dificuldade crescente em todos os modos, igual ao técnico.",
+  "version": "0.10.4.59",
+  "versionCode": 101
 }
