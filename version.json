@@ -1,18 +1,18 @@
 {
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.59/clube-de-origem-v0.10.4.59.apk",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.60/clube-de-origem-v0.10.4.60.apk",
   "changelog": {
     "added": [
-      "Modo Jogador sem escolha de dificuldade: Carreira, Copa, Brasileirão e Amistoso 5×5 com dificuldade crescente (rodada, fase ou progresso da conta + sequência de vitórias), recompensa ×0,85→×1,30. Técnico continua igual.",
-      "Bárbaro da Área mais caro: desbloqueio por compra 1.400 → 2.800 moedas (feito temático continua; força e bônus sem mudança)."
+      "Desafio do dia: todo dia um desafio novo, igual para todo mundo (regra especial + adversário do dia), numa partida do modo jogador. Primeira vitória +120 moedas e selo do dia no perfil; retry no mesmo dia +40 e o selo. Vira à meia-noite, sem acumular.",
+      "Conquistas da semana: 3 missões em qualquer modo (jogador, técnico e Expedição), moedas em cada uma e bônus de +150 ao fechar as 3. Renova segunda-feira, sem repetir as da semana anterior. Card novo na home abre a tela de Desafios."
     ],
     "fixed": [],
     "improved": []
   },
   "mandatory": false,
-  "sha256": "a15d69bf09824ae58f2aa188397c836c9e9f668f44b4ff007ad5a204357137ab",
-  "size": 72809178,
-  "sizeBytes": 72809178,
-  "summary": "Jogador sem Fácil/Normal/Elite: dificuldade crescente em todos os modos, igual ao técnico.",
-  "version": "0.10.4.59",
-  "versionCode": 101
+  "sha256": "52950fa07cacb51d11818275e813e17fe31698f4601454b8acf9cc725743b176",
+  "size": 72817370,
+  "sizeBytes": 72817370,
+  "summary": "Desafio do dia e Conquistas da semana: motivo novo para abrir o jogo todo dia.",
+  "version": "0.10.4.60",
+  "versionCode": 102
 }
