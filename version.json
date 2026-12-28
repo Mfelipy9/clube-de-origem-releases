@@ -1,18 +1,19 @@
 {
-  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.60/clube-de-origem-v0.10.4.60.apk",
+  "apkUrl": "https://github.com/Mfelipy9/clube-de-origem-releases/releases/download/v0.10.4.61/clube-de-origem-v0.10.4.61.apk",
   "changelog": {
     "added": [
-      "Desafio do dia: todo dia um desafio novo, igual para todo mundo (regra especial + adversário do dia), numa partida do modo jogador. Primeira vitória +120 moedas e selo do dia no perfil; retry no mesmo dia +40 e o selo. Vira à meia-noite, sem acumular.",
-      "Conquistas da semana: 3 missões em qualquer modo (jogador, técnico e Expedição), moedas em cada uma e bônus de +150 ao fechar as 3. Renova segunda-feira, sem repetir as da semana anterior. Card novo na home abre a tela de Desafios."
+      "Conta nova começa com poucas cartas liberadas (16 de 162, só o básico dos 3 estilos iniciais); o resto abre jogando ou comprando o desbloqueio. Quem já tinha cartas liberadas ou compradas mantém tudo."
     ],
-    "fixed": [],
+    "fixed": [
+      "Força da build sem spoiler: número mantido, sem rótulo entregando a build."
+    ],
     "improved": []
   },
   "mandatory": false,
-  "sha256": "52950fa07cacb51d11818275e813e17fe31698f4601454b8acf9cc725743b176",
+  "sha256": "640378b84f3c230a60844e8628277bf151358b186faca37e7ce0b7c88a091667",
   "size": 72817370,
   "sizeBytes": 72817370,
-  "summary": "Desafio do dia e Conquistas da semana: motivo novo para abrir o jogo todo dia.",
-  "version": "0.10.4.60",
-  "versionCode": 102
+  "summary": "Coleção inicial enxuta e força da build sem spoiler.",
+  "version": "0.10.4.61",
+  "versionCode": 103
 }
