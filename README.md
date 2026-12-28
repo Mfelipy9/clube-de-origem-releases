@@ -3,7 +3,7 @@
 Futebol roguelike de cartas para **Android**, em pixel art e **offline na
 partida** — internet só para verificar e baixar atualização, se você quiser.
 
-**Versão atual: v0.10.4.60**
+**Versão atual: v0.10.4.61**
 
 ⬇️ **[Baixar a versão mais recente](https://github.com/Mfelipy9/clube-de-origem-releases/releases/latest)**
 — instale por cima da anterior, o progresso é mantido.
@@ -13,15 +13,15 @@ builds, cartas, clubes e troféus explicados.
 
 ![Tela de abertura do Clube de Origem](imagens/abertura.png)
 
-## Novidades da v0.10.4.60
+## Novidades da v0.10.4.61
 
-**Desafio do dia e Conquistas da semana** — motivo novo para abrir o jogo todo dia.
+**Coleção inicial enxuta e força da build sem spoiler.**
 
-- 📅 Todo dia um desafio novo, igual para todo mundo: regra especial e adversário do dia, numa partida do modo jogador. Primeira vitória paga **+120 moedas** e o 🎖️ selo do dia no perfil; perdeu, pode tentar de novo no mesmo dia (+40 e o selo). Vira à meia-noite, sem acumular.
-- 🗓️ 3 missões por semana contando em qualquer modo — jogador, técnico e Expedição. Cada uma paga moedas; as 3 juntas pagam o bônus de **+150**. Renova toda segunda-feira, sem repetir as da semana anterior.
-- 🏠 Card novo na tela inicial com o desafio de hoje e o progresso da semana.
+- 🃏 Conta nova começa com **16 de 162 cartas** liberadas — só o básico dos 3 estilos iniciais. O resto abre jogando (nível, feitos, famílias e estilos) ou comprando o desbloqueio.
+- 💾 Quem já jogava mantém todas as cartas liberadas ou compradas.
+- 🔎 A força da build continua como número, sem rótulo entregando o que você descobriu.
 
-![Tela de Desafios: desafio do dia e conquistas da semana](imagens/desafios.png)
+![Minha build numa conta nova: coleção 16/162](imagens/colecao-inicial.png)
 
 ## O que é o jogo
 
@@ -31,8 +31,8 @@ montou — energia, custo, tags, sinergias e combos. Entre partidas tem draft
 1 de 3, oficina para fundir e melhorar cartas, desbloqueios e mercado: a
 build cresce de um jeito diferente a cada temporada.
 
-Build bagunçada sofre, build boa voa e goleia — e existem builds absurdas
-escondidas para descobrir jogando, sem receita pronta.
+Build bagunçada sofre, build boa voa e goleia — e o que funciona de verdade
+você descobre jogando, sem receita pronta.
 
 ![Tela inicial do jogo](imagens/home.png)
 
